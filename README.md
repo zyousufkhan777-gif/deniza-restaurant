@@ -27,7 +27,7 @@ The customer-facing website where users can:
 
 ### 🔐 Admin Panel
 
-🔗 https://deniza-restaurant-2isj.vercel.app/login
+🔗 https://deniza-restaurant-5sy2.vercel.app
 
 The admin dashboard allows administrators to:
 
